@@ -1,0 +1,5 @@
+{
+  "name": "AI Image Weaver",
+  "description": "Generate stunning images from text prompts using the power of the Gemini API. Simply describe the image you want to create and let the AI bring your vision to life.",
+  "requestFramePermissions": []
+}
